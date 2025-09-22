@@ -1,0 +1,184 @@
+<style>
+#bgimg
+ {
+  background: url(sp.jpg);
+  background-repeat:no-repeat;
+  background-size: cover;
+  }
+  input[text=text]
+  {
+   width: 100%;
+   padding: 10px 20px;
+   margin: 8px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button1
+  {
+   width: 90%;
+   padding: 12px 16px;
+   margin: 4px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button
+  {
+    background-color:#D2B0B0; /* white */
+    border: none;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-black;
+    font-size: 15px;
+    margin: 1px 1px;
+    cursor: pointer;
+  }
+  
+  
+  .button4
+  {
+    border-radius: 12px;
+  }
+ .container{
+          width: 700px;
+          height:400px;
+          background: transparent;
+          border: 1px solid rgb(0, 0, 64);
+          backdrop-filter: blur(2px);
+          box-shadow: 0 0 12px rgb(0, 255, 255);
+          border-radius: 80px; 
+          padding: 10px 10px;
+}
+
+  
+</style>
+<center>
+
+<body id="bgimg">
+<table border=0 class=container>
+<tr>
+<form name=f method=post action=Class.jsp>
+<th><font color=black size=4>Class Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Class_id>Class ID
+<option value=Name>Class Name
+</select>
+</th><p align=left>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><p align=left><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</tr>
+
+<tr>
+<form name=f method=post action=Room.jsp>
+<th><font color=black size=4>Room Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Room_id>Room ID
+<option value=Class_id>Class Name
+<option value=Desc1>Desc1
+<option value=Price>Price
+</select>
+</th>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</tr>
+
+
+
+<tr>
+<form name=f method=post action=Customer.jsp>
+<th><font color=black size=4>Customer Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Cname>Name
+<option value=Address>Address
+<option value=Status>Status
+</select>
+</th>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</tr>
+
+
+
+<tr>
+<form name=f method=post action=Employee.jsp>
+<th><font color=black size=4>Employee Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Emp_id>Employee ID
+<option value=Name>Name
+<option value=Job_Dept>Job Dept
+<option value=Address>Address
+<option value=Contact>Contact
+</select>
+</th>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</tr>
+
+
+
+<tr>
+<form name=f method=post action=Payment.jsp>
+<th><font color=black size=4>Payment Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Payment_id>payment ID
+<option value=Cust_id>Customer id
+<option value=Payment_Date>Payment Date
+</select>
+</th>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</tr>
+
+
+
+
+<tr>
+<form name=f method=post action=Reservation.jsp>
+<th><font color=black size=4>Reservation Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Reser_Id>Reservation ID
+<option value=Cust_Id>Customer ID
+<option value=Room_Id>Room ID
+<option value=Reser_data>Reservation Data
+<option value=Date_In>Date In
+<option value=Date_Out>Date Out
+</select>
+</th>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</tr>
+
+
+
+
+<tr>
+<form name=f method=post action=Transaction.jsp>
+<th><font color=black size=4>Transaction Detial</th>
+<th><select name=s class="button1 button4">
+<option value=Tran_Id>Transaction ID
+<option value=Name>Name
+<option value=Cust_Id>Customer ID
+<option value=Payment_Id>Payment Id
+<option value=Emp_Id>Employee Id
+<option value=Reser_Id>Reservation Id
+<option value=Tran_Date>Transaction Date
+</select>
+</th>
+<th><input type=text name=t1 class="button1 button4"></th>
+<th><input type=Submit name=b1 value=Special_Search class="button1 button4"></th>
+</form>
+</center>
+</tr>
+
+</table>
+</body>
+</html>

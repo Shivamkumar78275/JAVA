@@ -1,0 +1,93 @@
+<style>
+#bgimg
+ {
+  background: url(cu.jpg);
+  background-repeat:no-repeat;
+  background-size: cover;
+  }
+  input[text=text]
+  {
+   width: 100%;
+   padding: 12px 20px;
+   margin: 8px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button1
+  {
+   width: 80%;
+   padding: 12px 20px;
+   margin: 8px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button
+  {
+    background-color:#EFE4BC; /* white */
+    border: none;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-black;
+    font-size: 15px;
+    margin: 2px 2px;
+    cursor: pointer;
+  }
+  
+  .button4
+  {
+    border-radius: 20px;
+  }
+  .container{
+          width: 550px;
+          height: 150px;
+          background: transparent;
+          border: 2px solid rgb(255, 255, 255);
+          backdrop-filter: blur(3px);
+          box-shadow: 0 0 10px rgb(128, 255, 255); 
+          border-radius: 120px; 
+          padding: 30px 30px;
+}
+
+  
+</style>
+<body id="bgimg"><table border=0>
+
+<center>
+<form name=f method=post action=Customer.jsp>
+<table border=0 class=container>
+<tr>
+   <th><p align=center><font color=black size=5>Customer Id</th>
+   <th><input type=text name=t1 class="button1 button4" placeholder="Must starts with C"></th>
+</tr>
+<tr>
+   <th><p align=center><font color=black size=5>Class Name</th>
+   <th><input type=text name=t2 class="button1 button4" placeholder="Your name"></th>
+</tr>
+<tr>
+   <th><p align=center><font color=black size=5>Address</th>
+   <th><input type=text name=t3 class="button1 button4" placeholder="Your address"></th>
+</tr>
+<tr>
+   <th><p align=center><font color=black size=5>Status</th>
+   <th><input type=text name=t4 class="button1 button4" placeholder="your s"></th>
+</tr>
+   <th colspan=2><input type=button name=b1 value=New class="button button4">
+ 		 <input type=submit name=b1 value=Delete class="button button4">
+		 <input type=submit name=b1 value=Allsearch class="button button4">
+		 <input type=submit name=b1 value=Psearch class="button button4">
+		 <input type=button name=b1 value=Home onclick="g()" class="button button4">
+		 </th>
+</tr>
+</table>
+</form>
+<script>
+function g()
+      {
+	window.open("MyMenu.html","_self")
+      }
+
+</script>

@@ -1,0 +1,94 @@
+<style>
+#bgimg
+ {
+  background: url(c1.jpg);
+  background-repeat:no-repeat;
+  background-size: cover;
+  }
+  input[text=text]
+  {
+   width: 100%;
+   padding: 12px 20px;
+   margin: 8px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button1
+  {
+   width: 80%;
+   padding: 12px 20px;
+   margin: 8px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button
+  {
+    background-color:#C4AB48; /* white */
+    border: none;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-black;
+    font-size: 15px;
+    margin: 2px 2px;
+    cursor: pointer;
+  }
+  
+  .button4
+  {
+    border-radius: 20px;
+  }
+.container{
+          width: 600px;
+          height: 200px;
+          background: transparent;
+          border: 1px solid gray;
+          backdrop-filter: blur(2px);
+          box-shadow: 0 0 10px rgb(128, 255, 0); 
+          border-radius: 80px; 
+          padding: 30px 30px;
+}
+
+
+</style>
+<body id="bgimg">
+<center>
+
+<form name=f method=post action=Class.jsp>
+<table border=0 class=container>
+<tr>
+   <th><p align=center><font color=black size=5>Class Id</th>
+   <th><input type=text name=t1 class="button1 button4" placeholder="Must starts with C"></th>
+</tr>
+<tr>
+   <th><p align=center><font color=black size=5>Class Name</th>
+   <th><input type=text name=t2 class="button1 button4" placeholder="Your name"></th>
+</tr>
+<tr>
+   <th colspan=2><input type=reset name=b1 value=New onclick="cln()" class="button button4">
+ 		 <input type=submit name=b1 value=Save class="button button4">
+		 <input type=submit name=b1 value=Allsearch class="button button4">
+		 <input type=submit name=b1 value=Psearch class="button button4">
+		 <input type=button name=b1 value=Home onclick="g()" class="button button4"></th>
+</tr>
+</table>
+</body>
+</form>
+<script>
+function cln()
+{
+	f.t1.value=""
+	f.t2.value=""
+
+}
+function g()
+  {
+	window.open("MyMenu.html","_self")
+	
+	}
+</script>
+
+    

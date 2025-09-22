@@ -1,0 +1,247 @@
+<style>
+#bgimg
+ {
+  background: url(me.jpg);
+  background-repeat:no-repeat;
+  background-size: cover;
+  }
+  input[text=text]
+  {
+   width: 100%;
+   padding: 12px 20px;
+   margin: 8px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button1
+  {
+   width: 60%;
+   padding: 12px 16px;
+   margin: 4px 0;
+   box-sizing: border-box;
+   border: none;
+   border-bottom: 2px solid red;
+  }
+  .button
+  {
+    background-color:#D2B0B0; /* white */
+    border: none;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-black;
+    font-size: 15px;
+    margin: 1px 1px;
+    cursor: pointer;
+  }
+  
+  
+  .button4
+  {
+    border-radius: 12px;
+  }
+ .container{
+          width: 700px;
+          height:400px;
+          background: transparent;
+          border: 1px solid rgb(0, 0, 64);
+          backdrop-filter: blur(1px);
+          box-shadow: 0 0 20px rgb(130, 280, 20); 
+          border-radius: 120px; 
+          padding: 30px 30px;
+}  
+</style>
+<center>
+<body id="bgimg">
+
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<table border=0>
+<tr height=100>
+</tr>
+<tr >
+
+</table>
+<table border=0 class=container>
+
+<th><font color=white size=5>Customer</th>
+       <th><input type=button name=b1 value=Save onclick="save_customer()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_customer()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_customer()" class="button1 button4"></th>
+       <form name=f method=post action=Customer.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+<tr>
+<th><font color=white size=5>Reservation</th>
+       <th><input type=button name=b1 value=Save onclick="save_reservation()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_reservation()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_reservation()" class="button1 button4"></th>
+       <form name=f method=post action=Reservation.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+<tr>
+<th><font color=white size=5>Class</th>
+       <th><input type=button name=b1 value=Save onclick="save_class()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_class()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_class()" class="button1 button4"></th>
+       <form name=f method=post action=Class.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+<tr>
+<th><font color=white size=5>Room</th>
+       <th><input type=button name=b1 value=Save onclick="save_room()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_room()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_room()" class="button1 button4"></th>
+       <form name=f method=post action=Room.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+<tr>
+<th><font color=white size=5>Payment</th>
+       <th><input type=button name=b1 value=Save onclick="save_payment()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_payment()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_payment()" class="button1 button4"></th>
+       <form name=f method=post action=Payment.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+<tr>
+<th><font color=white size=5>Transaction</th>
+       <th><input type=button name=b1 value=Save onclick="save_transaction()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_transaction()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_transaction()" class="button1 button4"></th>
+       <form name=f method=post action=Transaction.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+<tr>
+<th><font color=white size=5>Employee</th>
+       <th><input type=button name=b1 value=Save onclick="save_employee()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Update onclick="update_employee()" class="button1 button4"></th>
+       <th><input type=button name=b1 value=Delete onclick="delete_employee()" class="button1 button4"></th>
+       <form name=f method=post action=Employee.jsp>
+       <th><input type=submit name=b1 value="Allsearch" class="button1 button4"></th>
+       </form>
+</tr>
+</form>
+</table>
+</center>
+</body>
+</html>
+<script>
+   function save_customer()
+   {
+	   window.open("customer.html","_self")
+   }
+   function update_customer()
+   {
+	   window.open("Updatecustomer.html","_self")
+   }
+   function delete_customer()
+   {
+	   window.open("Deletecustomer.html","_self")
+   }
+   
+   
+   function save_reservation()
+   {
+	   window.open("reservation.html","_self")
+   }
+   function update_reservation()
+   {
+	   window.open("Updatereservation.html","_self")
+   }
+   function delete_reservation()
+   {
+	   window.open("Deletereservation.html","_self")
+   }
+   
+   
+   
+   function save_class()
+   {
+	   window.open("class.html","_self")
+   }
+   function update_class()
+   {
+	   window.open("Updateclass.html","_self")
+   }
+   function delete_class()
+   {
+	   window.open("Deleteclass.html","_self")
+   }
+   
+
+   
+   
+   
+   function save_room()
+   {
+	   window.open("room.html","_self")
+   }
+   function update_room()
+   {
+	   window.open("Updateroom.html","_self")
+   }
+   function delete_room()
+   {
+	   window.open("Deleteroom.html","_self")
+   }
+   
+   
+   
+   
+
+   function save_payment()
+   {
+	   window.open("payment.html","_self")
+   }
+   function update_payment()
+   {
+	   window.open("Updatepayment.html","_self")
+   }
+   function delete_payment()
+   {
+	   window.open("Deletepayment.html","_self")
+   }
+    
+   
+   
+
+   function save_transaction()
+   {
+	   window.open("transaction.html","_self")
+   }
+   function update_transaction()
+   {
+	   window.open("Updatetransaction.html","_self")
+   }
+   function delete_transaction()
+   {
+	   window.open("Deletetransaction.html","_self")
+   }
+    
+   
+   
+   
+   function save_employee()
+   {
+	   window.open("employee.html","_self")
+   }
+   function update_employee()
+   {
+	   window.open("Updateemployee.html","_self")
+   }
+   function delete_employee()
+   {
+	   window.open("Deleteemployee.html","_self")
+   }
+   
+</script>
